@@ -1,0 +1,21 @@
+ # Actividad 2
+> # QCA - Participación Política Juvenil
+> 
+> datos <- data.frame(
++   Interes_Politico = c(0,0,0,0,1,1,1,1),
++   Redes_Sociales = c(0,0,1,1,0,0,1,1),
++   Educacion_Civica = c(0,1,0,1,0,1,0,1),
++   Participacion = c(0,0,0,1,0,1,1,1)
++ )
+> 
+> print(datos)
+  Interes_Politico Redes_Sociales Educacion_Civica Participacion
+1                0              0                0             0
+2                0              0                1             0
+3                0              1                0             0
+4                0              1                1             1
+5                1              0                0             0
+6                1              0                1             1
+7                1              1                0             1
+8                1              1                1             1
+> 
